@@ -1,0 +1,36 @@
+/* Shared visual identity, matched to the reviewed homepage. */
+:root{--forest:#153F30;--lime:#C4F24A;--sky:#79CFF1;--gold:var(--lime);--sage:#4F824B;--ivory:#FFFFFF;--pale:#EAF7FE;--ink:#20392F;--muted:#4D6359;--line:#D5E2DC}
+.status-bar{background:#0E3024}
+.status-bar span{color:var(--lime)}
+footer{background:#103426}
+.footer-top h2{color:var(--lime)}
+.primary{background:var(--lime);color:#123627}
+.primary:hover{background:#D5FF73}
+.outline:hover{background:var(--pale)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#0879B0}
+footer a:focus-visible{outline-color:var(--lime)}
+/* Each interior page keeps its own structure and information hierarchy. */
+.interior .notice{background:var(--pale);border-left-color:var(--sky)}
+.interior .pale .notice{background:#fff}
+.interior .section{padding-block:76px}
+.interior .section-heading .eyebrow{color:#336A41}
+.interior .simple-card{border-color:#C5DBE6}
+.interior .simple-card p,.interior .journey p,.interior .pathway>p:not(.eyebrow){font-size:1rem}
+.interior .journey article{border-top-color:var(--sky)}
+.interior .journey-dot{border-color:var(--pale)}
+.interior .target-grid strong{color:var(--lime)}
+.interior .target-grid strong span{color:var(--sky)}
+.interior .target-grid p{color:#D5E5DA}
+.interior .track{background:#E2EDF1}
+.interior .track span{background:var(--forest)}
+.interior .budget-row:first-child .track span{background:var(--forest)}
+.interior .callout{background:var(--lime);border:0;border-radius:3px;padding:44px;margin-bottom:76px}
+.interior .callout h2{font-size:clamp(2.1rem,3.3vw,3.1rem);letter-spacing:-.05em}
+.interior .callout .button{background:var(--forest);color:#fff;min-height:56px}
+.interior .callout .button:hover{background:#245940}
+.interior .pathway{border-color:#C5DBE6}
+.interior .pathway:nth-child(2){background:var(--pale)}
+.interior .dark .eyebrow{color:var(--lime)}
+.interior .dark a:focus-visible{outline-color:var(--lime)}
+@media(max-width:1000px){.interior .section{padding-block:60px}}
+@media(max-width:700px){.interior .section{padding-block:48px}.interior .callout{padding:30px 25px;margin-bottom:48px}.interior .callout h2{font-size:2rem}}

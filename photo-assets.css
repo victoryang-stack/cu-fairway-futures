@@ -1,0 +1,19 @@
+/* Photo fitting and credits only; existing page structure and brand palette retained. */
+/* Columns follow the two source aspect ratios: 1400/1845 and 1400/2100.
+   This gives matching visible photo heights without fixed-height letterboxing. */
+.home .photo-pair{grid-template-columns:minmax(0,140fr) minmax(0,123fr)}
+.home .photo-panel img.approved-photo{display:block;width:100%;height:auto;object-fit:contain;object-position:top center;background:var(--forest)}
+.home .learning-art img.approved-photo{object-fit:contain;object-position:center;background:var(--pale)}
+.learning-art img.approved-photo{object-fit:contain;object-position:center;background:var(--pale);border-radius:4px}
+.image-credits-link{display:inline-block;margin-top:12px;font-size:.875rem;color:inherit}
+.credits-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.credit-card{border:1px solid var(--line);border-radius:4px;overflow:hidden;scroll-margin-top:30px}
+.credit-card>img{width:100%;height:340px;object-fit:contain;background:var(--pale)}
+.credit-copy{padding:26px}
+.credit-copy h2{font-size:1.5rem;letter-spacing:-.03em;overflow-wrap:anywhere}
+.credit-copy .eyebrow{font-size:.75rem;margin-bottom:12px}
+.credit-copy p{font-size:.95rem}
+.credit-copy .small{font-size:.875rem}
+.license-note{margin-top:45px;max-width:900px}
+.license-note h2{font-size:2rem}
+@media(max-width:700px){.credits-grid{grid-template-columns:1fr;gap:25px}.credit-card>img{height:310px}.credit-copy{padding:22px}.credit-copy h2{font-size:1.4rem}}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1325652,
+    "title": "Man Teaching Girl How to Putt",
+    "creator": "Jopwell",
+    "source_url": "https://www.pexels.com/photo/man-teaching-girl-how-to-putt-1325652/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "checked_and_downloaded": "2026-12-08",
+    "location": "Home hero, On the course",
+    "modifications": "Proportional resizing and WebP compression. CSS object-fit: contain preserves the full frame; no cropping, retouching, AI generation, or content alteration.",
+    "alt": "An adult guiding a young golfer\u2019s grip during putting practice.",
+    "files": [
+      {
+        "path": "images/golf-coaching.webp",
+        "width": 1400,
+        "height": 1845
+      },
+      {
+        "path": "images/golf-coaching-small.webp",
+        "width": 640,
+        "height": 844
+      }
+    ]
+  },
+  {
+    "id": 5306436,
+    "title": "Students Doing Their Classwork",
+    "creator": "Antoni Shkraba",
+    "source_url": "https://www.pexels.com/photo/students-doing-their-classwork-5306436/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "checked_and_downloaded": "2026-12-08",
+    "location": "Home hero, In the classroom",
+    "modifications": "Proportional resizing and WebP compression. CSS object-fit: contain preserves the full frame; no cropping, retouching, AI generation, or content alteration.",
+    "alt": "Students working together around a laptop with an adult nearby.",
+    "files": [
+      {
+        "path": "images/academic-support.webp",
+        "width": 1400,
+        "height": 2100
+      },
+      {
+        "path": "images/academic-support-small.webp",
+        "width": 640,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "id": 8419636,
+    "title": "A Teacher Talking to His Student",
+    "creator": "RDNE Stock project",
+    "source_url": "https://www.pexels.com/photo/a-teacher-talking-to-his-student-8419636/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "checked_and_downloaded": "2026-12-08",
+    "location": "Home lower mentorship section",
+    "modifications": "Proportional resizing and WebP compression. CSS object-fit: contain preserves the full frame; no cropping, retouching, AI generation, or content alteration.",
+    "alt": "A teacher and student talking together in a school hallway.",
+    "files": [
+      {
+        "path": "images/mentorship.webp",
+        "width": 1400,
+        "height": 933
+      },
+      {
+        "path": "images/mentorship-small.webp",
+        "width": 640,
+        "height": 427
+      }
+    ]
+  },
+  {
+    "id": 1325655,
+    "title": "Boy Holding Golf Club in Front of Crouching Woman",
+    "creator": "Jopwell",
+    "source_url": "https://www.pexels.com/photo/boy-holding-golf-club-in-front-of-crouching-woman-1325655/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "checked_and_downloaded": "2026-12-08",
+    "location": "About Us mission and vision section",
+    "modifications": "Proportional resizing and WebP compression. CSS object-fit: contain preserves the full frame; no cropping, retouching, AI generation, or content alteration.",
+    "alt": "A crouching instructor guiding a young golfer holding a club beside a ball.",
+    "files": [
+      {
+        "path": "images/about-golf.webp",
+        "width": 1400,
+        "height": 1387
+      },
+      {
+        "path": "images/about-golf-small.webp",
+        "width": 640,
+        "height": 634
+      }
+    ]
+  }
+]
